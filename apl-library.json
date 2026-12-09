@@ -1,20 +1,20 @@
 {
-  "name": "openbb_derivatives",
-  "package": "openbb-derivatives",
-  "version": "1.0.0",
-  "title": "مكتبة openbb_derivatives — مكتبة openbb_derivatives للغة APL للغة APL",
-  "description": "مكتبة openbb_derivatives للغة APL. كلمات عربية للغة APL تلف حزمة openbb_derivatives.",
-  "entry": "openbb_derivatives_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openbb-derivatives"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openbb_derivatives"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openbb_derivatives"
+ "name": "openbb_derivatives",
+ "package": "openbb-derivatives",
+ "version": "1.0.0",
+ "title": "مكتبة openbb_derivatives للغة APL",
+ "description": "مكتبة openbb_derivatives للغة APL. كلمات عربية للغة APL تلف حزمة openbb_derivatives.",
+ "entry": "openbb_derivatives_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openbb-derivatives"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openbb_derivatives"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openbb_derivatives"
 }
